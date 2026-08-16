@@ -1,0 +1,6 @@
+{
+  "name": "SlideGenius AI - AI Presentation Generator",
+  "description": "Professional full-stack AI presentation generator with automatic topic analysis, dynamic slide architecture, intelligent design engine, real-time editor, and PPTX/PDF/PNG exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
